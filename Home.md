@@ -8,3 +8,7 @@ Welcome to the Economica wiki!
 Henderson filter
 
 ## Seasonal adjustment
+
+## Algebra
+
+LogMean[a,b] - is a logarithmic average of a and b.
