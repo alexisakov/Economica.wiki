@@ -1,1 +1,1 @@
-[asdfa https://github.com/alexisakov/Economica/blob/master/Kernel/misc/LogMean.m]
+[Source file.](https://github.com/alexisakov/Economica/blob/master/Kernel/misc/LogMean.m)
