@@ -1,0 +1,1 @@
+https://github.com/alexisakov/Economica/blob/master/Kernel/misc/LogMean.m
