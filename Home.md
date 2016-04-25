@@ -7,6 +7,10 @@ Welcome to the Economica wiki!
 
 Henderson filter
 
+## Non-standard charts
+
+TimeSeriesBarChart
+
 ## Seasonal adjustment
 
 ## Algebra
